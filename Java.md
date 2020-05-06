@@ -1,4 +1,9 @@
 # Java 정리
+객체지향 프로그래밍을 하자!
+- 목적 : 클래스 재사용성을 높이자.
+
+## 접근제어
+public, deault(package), protected, private
 
 ## 캡슐화
 은닉된 정보에 접근할 수 있는 기능을 제공한다. 설정(set) / 얻기(get)
