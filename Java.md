@@ -11,6 +11,9 @@
 
 ```
 public class Star{
+ **privat**e String color;
+ private String size;
+
 
 
 }
