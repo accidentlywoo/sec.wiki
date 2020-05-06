@@ -175,3 +175,5 @@ class Child extends Parent{
 new Child().i = false;
 ```
 super 키워드는 현재 객체에서 부모객체에 접근.
+
+super() 부모 생성자 호출하라!
