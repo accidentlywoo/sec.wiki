@@ -101,6 +101,12 @@ lass Single{
 ```
 static method는 인스턴스화한 객체의 method영역에서 메서드 시그니처가 없다. class Area에서 뒤적거림
 
+static method를 사용함으로써 장점을 뽑을 수 있는 메소드
+ - 유틸 클래스
+ - 정적 팩토리 메서드
+ - 빌더 패턴
+ - 싱글톤
+
 ## 상속
 Is A 관계
 
