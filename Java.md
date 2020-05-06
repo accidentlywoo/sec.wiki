@@ -33,7 +33,7 @@ public class Star{
 ```
 
 ## 정적 멤버와 static
-클래스 이름으로 접근하는게 메모리 효율에 좋다.
+클래스 로딩시 초기화된다. this 키워드 사용불가. 클래스 이름으로 접근하는게 메모리 효율에 좋다.
 
 ```
 class Single{
@@ -65,4 +65,24 @@ System.out.println(s1.sv); //효율 쌉 손해, IDE에서 warning을 표시한�
 
 ```
 System.out.println(Single.sv); // 이렇게 사용하자.
+```
+```
+lass Single{
+	int iv;
+	static int sv;
+	private Single() {}
+	static void test() {
+//		System.out.println(this);
+//		System.out.println(iv);
+//		System.out.println(this.iv);
+//		System.out.println(plus);
+//		System.out.println(this.plus);
+	}
+	static void plus(int i) {
+		sv =  sv+i;
+	}
+	static Single getInstance() {
+		return new Single();
+	}
+}
 ```
