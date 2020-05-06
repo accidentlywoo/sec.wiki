@@ -64,5 +64,5 @@ System.out.println(s1.sv); //효율 쌉 손해, IDE에서 warning을 표시한�
 ```
 
 ```
-System.out.println(Single.sv); 
+System.out.println(Single.sv); // 이렇게 사용하자.
 ```
