@@ -58,3 +58,11 @@ class Main{
 
 ```
 static 필드를 인스턴스화 해서 접근하면 스택에서 .메소드로 힙영역을 뒤지고 없으면 ClassArea를 뒤지기 때문에 효율이 떨어진다.
+
+```
+System.out.println(s1.sv); //효율 쌉 손해, IDE에서 warning을 표시한다.
+```
+
+```
+System.out.println(Single.sv); 
+```
