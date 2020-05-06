@@ -11,10 +11,13 @@
 
 ```
 public class Star{
- **privat**e String color;
+ private String color;
  private String size;
 
-
-
+ public void setColor(String color) {
+  // 설정 제어문 작성 
+  this.color = color;
+ }
+ public String getColor(){return color;}
 }
 ```
