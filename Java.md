@@ -108,7 +108,7 @@ static method를 사용함으로써 장점을 뽑을 수 있는 메소드
  - 싱글톤
 
 ## 상속
-Is A 관계
+**Is A 관계**
 ```
 class Person{
   String name;
@@ -135,7 +135,7 @@ class Account extends Person{
 Account는 Person이 아니다.
 
 
-Has A 관계 
+**Has A 관계 **
 ```
 class Person{
   String name;
@@ -149,3 +149,18 @@ class Account{
 }
 ```
 Account는 Person정보를 갖는다.
+
+상속시 멤버필드명 중복
+```
+class GrandParent{
+int i;
+}
+class Parent extends GrandParent{
+String i;
+}
+class Child extends Parent{
+boolean i;
+}
+
+new Child().i = false;
+```
