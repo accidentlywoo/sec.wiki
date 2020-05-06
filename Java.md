@@ -109,5 +109,43 @@ static method를 사용함으로써 장점을 뽑을 수 있는 메소드
 
 ## 상속
 Is A 관계
+```
+class Person{
+  String name;
+  String addr;
+}
+
+class Customer extends Person{
+  String id;
+  String pwd;
+}
+```
+Customer은 Person이다.
+```
+class Person{
+  String name;
+  String addr;
+}
+
+class Account extends Person{
+  String id;
+  String pwd;
+}
+```
+Account는 Person이 아니다.
+
 
 Has A 관계 
+```
+class Person{
+  String name;
+  String addr;
+}
+
+class Account{
+  String id;
+  String pwd;
+  Person PersonInfo;
+}
+```
+Account는 Person정보를 갖는다.
