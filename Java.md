@@ -2,6 +2,19 @@
 객체지향 프로그래밍을 하자!
 - 목적 : 클래스 재사용성을 높이자.
 
+## 객체지향언어의 조건
+ 1. 상속
+    단일 상속 
+
+    extends : class 하위클래스 extends 상위클래스{} 
+
+    상속은 "Is A"||"Kind Of" 관계일때 사용한다. 논리적인 설계를 하자!
+
+    "Has A"관계로 표현할 수 있어야 한다.
+
+ 2. 캡슐화 - 접근제어
+ 3. 다형성
+
 ## 접근제어
 public, deault(package), protected, private
 
@@ -87,3 +100,8 @@ lass Single{
 }
 ```
 static method는 인스턴스화한 객체의 method영역에서 메서드 시그니처가 없다. class Area에서 뒤적거림
+
+## 상속
+Is A 관계
+
+Has A 관계 
