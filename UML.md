@@ -30,5 +30,7 @@ class Person{
 }
 ```
 --UML 표기법->
+
 -id:String
+
 -pwd:String
