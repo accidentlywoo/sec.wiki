@@ -1,5 +1,7 @@
 # UML
 
+## 메소드 표기법
+
 public -> +
 return type -> 위치 이동
 ```
@@ -19,3 +21,14 @@ public String setName(String name){}
 ```
 -UML 표기법->
 + getName(String) : (void)
+
+## 필드 표기법
+```
+class Person{
+ private String id;
+ private String pwd;
+}
+```
+--UML 표기법->
+-id:String
+-pwd:String
