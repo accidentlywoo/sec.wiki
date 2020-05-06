@@ -16,7 +16,10 @@
  3. 다형성
 
 ## 접근제어
-public, deault(package), protected, private
+- public : 누구나
+- protected : 동일 패키지에서 접근가능, 다른 패키지의 하위클래스에서 접근가능
+- deault(package) : 동일 패키지에서 접근가능
+- private : 자기자긴만 쌉 가능
 
 ## 캡슐화
 은닉된 정보에 접근할 수 있는 기능을 제공한다. 설정(set) / 얻기(get)
