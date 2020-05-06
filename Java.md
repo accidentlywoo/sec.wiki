@@ -108,6 +108,8 @@ static method를 사용함으로써 장점을 뽑을 수 있는 메소드
  - 싱글톤
 
 ## 상속
+힙 메모리를 그릴때, 자식객체의 메모리안에 부모객체의 영역이 먼저 생긴다. (책이 잘못됨. 따로 생겨서 상속받거나 그렇지 않다.)
+
 **Is A 관계**
 ```
 class Person{
@@ -156,11 +158,20 @@ class GrandParent{
 int i;
 }
 class Parent extends GrandParent{
-String i;
+  String i;
+  void pm(){
+    super.i = 10;
+  }
 }
 class Child extends Parent{
-boolean i;
+  boolean i;
+  void m(){
+    this.i = true;
+    super.i = "hello";
+    pm();
+  }
 }
 
 new Child().i = false;
 ```
+super 키워드는 현재 객체에서 부모객체에 접근.
