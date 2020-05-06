@@ -31,3 +31,30 @@ public class Star{
  public String getColor(){return color;}
 }
 ```
+
+## 정적 멤버와 static
+클래스 이름으로 접근하는게 메모리 효율에 좋다.
+
+```
+class Single{
+	static int sv;
+	private Single() {}
+	static void plus(int i) {
+		sv =  sv+i;
+	}
+	static Single getInstance() {
+		return new Single();
+	}
+}
+
+class Main{
+ public static void main(String[] args) {
+  System.out.println(Single.sv);
+
+  Single s1 = Single.getInstance();
+  System.out.println(s1.sv);
+ }
+}
+
+```
+static 필드를 인스턴스화 해서 접근하면 스택에서 .메소드로 힙영역을 뒤지고 없으면 ClassArea를 뒤지기 때문에 효율이 떨어진다.
