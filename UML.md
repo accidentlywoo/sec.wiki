@@ -34,3 +34,8 @@ class Person{
 -id:String
 
 -pwd:String
+
+## 표기법 정리
+ - +: public
+ - #: protected
+ - -: private
