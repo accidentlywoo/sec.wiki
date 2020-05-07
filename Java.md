@@ -188,7 +188,7 @@ super() 부모 생성자 호출하라!
 ## 오버라이드 규칙
 1. 상속관계 메서드
 2. 메서드명 동일, 매개변수(자료형, 개수, 순서) 동일, 반환형도 동일
-3. 상위 메서드 접근범위 <- 하위메서드 접근범위
+3. 상위 메서드 접근범위 <= 하위메서드 접근범위
 ```
 class P{  // 컴파일러에서 class P extends Object{ 로 변환
  void m(){}
@@ -204,4 +204,13 @@ class C extends P{
 ## Object 최상위 객체
 Object
 - +hashCode():int
-- +
+- +toString():String
+- +equals(Object):boolean
+
+String
+- +hashCode():int
+- +toString():String
+- +equals(Object):boolean
+
+StringBuffer
+- +toString():String
