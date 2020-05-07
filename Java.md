@@ -140,7 +140,7 @@ class Account extends Person{
 Account는 Person이 아니다.
 
 
-**Has A 관계 **
+**Has A 관계**
 ```
 class Person{
   String name;
