@@ -181,14 +181,16 @@ super 키워드는 현재 객체에서 부모객체에 접근.
 
 super() 부모 생성자 호출하라!
 
-다형성의 개념을 체크하자
+다형성의 개념을 체크하자.
+ - auto up casting
+ - 강제 down casting
 
 ## 오버라이드 규칙
 1. 상속관계 메서드
 2. 메서드명 동일, 매개변수(자료형, 개수, 순서) 동일, 반환형도 동일
 3. 상위 메서드 접근범위 <- 하위메서드 접근범위
 ```
-class P{
+class P{  // 컴파일러에서 class P extends Object{ 로 변환
  void m(){}
  void m1(){}
 }
@@ -198,3 +200,8 @@ class C extends P{
 }
 ```
 4. 예외선언
+
+## Object 최상위 객체
+Object
+- +hashCode():int
+- +
