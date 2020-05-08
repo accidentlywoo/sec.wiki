@@ -228,3 +228,18 @@ StringBuffer
 ## Final Method 와 Abstract Method
  - final 메서드 : 재정의(overriding 못함) 금지
  - abstract 메서드 : 반드시 재정의 필요, 추상 메소드를 갖고있는 클래스는 반드시 추상 클래스여야 한다.
+
+## Abstract Class
+new 키워드를 사용해서 인스턴스화 할 수 없다.
+
+생성자가 있는데 protected 접근 제어자가 붙어있다.
+
+-> 하위 클래스에서 확장했을때, 생성자가 필요하기 때문에 만들어져있다.
+
+ex) Abstract Class 인 Calendar 클래스는 
+Calendar(), Calendar(TimeZone zone, Locale aLocale) 생성자가 있는다.
+
+Calendar 클래스의 하위 클래스인 GregorianCalendar는
+Calendar.getInstance()로 인스턴스화할 수 있다.
+
+GregorianCalendar클래스는 확장한 Calendar 추상 클래스의 생성자를 사용해(super()) 생성자 활용한다!
