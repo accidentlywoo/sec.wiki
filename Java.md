@@ -267,4 +267,10 @@ class ABCImp implements ABC{
 }
 
 abstract class ABCImp2 implements ABC{} // 컴파일 에러 나지 않는다.
+
+class ABCImp3 extends Parents implements ABC{
+ public void abc(){}
+ public void a(){}
+ public void b(){} 
+}
 ```
