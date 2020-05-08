@@ -214,3 +214,12 @@ String
 
 StringBuffer
 - +toString():String
+
+
+***
+
+## Final Class 와 Abstract Class
+클래스의 역할
+- 객체를 만드는 틀(final class)
+- 하위 클래스들의 공통점을 모아둠(abstract class)
+일반적인 클래스들은 이둘의 특징을 모두 갖는다.
