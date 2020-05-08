@@ -220,7 +220,11 @@ StringBuffer
 
 ## Final Class 와 Abstract Class
 클래스의 역할
-- 객체를 만드는 틀(final class)
-- 하위 클래스들의 공통점을 모아둠(abstract class)
+ - 객체를 만드는 틀(final class)
+ - 하위 클래스들의 공통점을 모아둠(abstract class)
 
 일반적인 클래스들은 이둘의 특징을 모두 갖는다.
+
+## Final Method 와 Abstract Method
+ - final 메서드 : 재정의(overriding 못함) 금지
+ - abstract 메서드 : 반드시 재정의 필요, 추상 메소드를 갖고있는 클래스는 반드시 추상 클래스여야 한다.
