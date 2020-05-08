@@ -6,3 +6,5 @@
  - DTO : DataTranferObject
  - VO : ValueObject
 
+## Interface 설계
+Composition 공부
