@@ -7,4 +7,6 @@
  - VO : ValueObject
 
 ## Interface 설계
+디자인 패턴 공부의 필요성이 시작.
+
 Composition 공부
