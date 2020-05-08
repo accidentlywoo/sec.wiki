@@ -243,3 +243,28 @@ Calendar 클래스의 하위 클래스인 GregorianCalendar는
 Calendar.getInstance()로 인스턴스화할 수 있다.
 
 GregorianCalendar클래스는 확장한 Calendar 추상 클래스의 생성자를 사용해(super()) 생성자 활용한다!
+
+## Interface
+```
+interface A{
+  int A_CNT = 1;
+  void a();
+}
+
+interface B{
+  void b();
+}
+
+interface ABC extends A, B{
+  void abc(); // public abstract void abc();
+}
+
+class ABCImp implements ABC{
+ //void abc(){} 접근제어자 컴파일 에러
+ public void abc(){}
+ public void a(){}
+ public void b(){} 
+}
+
+abstract class ABCImp2 implements ABC{} // 컴파일 에러 나지 않는다.
+```
