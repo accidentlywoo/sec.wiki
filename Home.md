@@ -2,4 +2,4 @@
 
 ## [[Java]]
 ## [[UML]]
-## [[Architecture]]
+## [[Architecture - Basic]]
