@@ -39,3 +39,4 @@ class Person{
  - +: public
  - #: protected
  - -: private
+ - 밑줄 : static
