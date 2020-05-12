@@ -274,3 +274,25 @@ class ABCImp3 extends Parents implements ABC{
  public void b(){} 
 }
 ```
+
+## Exception
+- 효율성을 생각하고 코드를 작성하는 것이 좋다.
+
+ex) for문에서 Exception 체크를 해야할 때는
+```
+// Bad Code
+for(int i = 0 ; i < 10000; i++){
+  try{
+    exceptionCheckPlease(i);
+  }catch{}
+}
+```
+```
+// good code
+try{
+  for(int i = 0; i < 10000; i ++){
+    exceptionCheckPlease(i);
+  }
+}catch{}
+```
+매번 체크하는 것보다. for문이 깨질때 catch하는 것이 좋다.
