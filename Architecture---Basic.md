@@ -14,4 +14,6 @@ Composition 공부
 ## layer 와 tier
 - Layer 
 
-Service Layer : Use case(작업이 필요한 기능) 별로 서비스가 만들어진다. 
+Service Layer : Use case(작업이 필요한 기능) 별로 서비스가 만들어진다. 메소드명을 사용자기준으로 작성한다.
+
+DAO : SQL 문 사용.
