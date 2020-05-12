@@ -296,3 +296,20 @@ try{
 }catch{}
 ```
 매번 체크하는 것보다. for문이 깨질때 catch하는 것이 좋다.
+
+### Exception 에서 setMessage() 는없다. 메세지를 설정하고 싶다면?
+강제로 Exception을 발생시키고, 생성자에 메시지를 담고, 클래스 생성한다.
+```
+throw new IOException("예외 발생");
+```
+
+### throws를 JVM으로?
+throws를 뒤지게 써서 main메소드까지 넘기면 JVM까지 넘길 수 있다. 
+
+### 멀티 Exception
+디테일한 Exception catch구문을 작성하고 싶다면, 하위클래스부터 catch 구문을 작성해야 flow에 맞다.
+
+### 사용자 정의 Exception
+서비스단의 Exception때문에 코드가 지저분해질 수 있기때문에 사용자 정의 Exception을 작성할 수 있다.
+
+주로 기능별, 메소드별로 만들 수 있다.
