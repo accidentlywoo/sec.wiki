@@ -25,6 +25,7 @@ class P{
 class C extends P{
   public void m() throws IOException{}
   public void m() throws FileNotFoundException{} // IOException의 하위 Exception이라 사용가능
+  public void m(){}
   // public void m() throws {} //  컴파일 오류
   // public void m() throws SQLException{}
 }
