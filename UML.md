@@ -40,3 +40,7 @@ class Person{
  - #: protected
  - -: private
  - 밑줄 : static
+
+## 관계 표시
+- 의존관계(사용관계) 표시 : 실선과 열린 화살촉 >
+- 상속관계 표시 : 점선과 막힌 삼각형 ▽ 
