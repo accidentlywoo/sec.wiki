@@ -30,3 +30,42 @@ class C extends P{
   // public void m() throws SQLException{}
 }
 ```
+
+## 정보제공용 클래스
+JAVA SE
+- Class : 클래스 정보 ( 클래스이름, 메소드들, 멤버필드들)
+- Object : 객체정보 ( hashCode(), toString())
+- File : 파일크기, 쓰기/읽기 가능, 최종사용시간
+
+### intaceof 와 Class 클래스
+```
+void m(Object o){
+  //o.a() Object에 없는 메소드 호출 : 컴파일 오류
+  if(o instanceof A){ // 다운캐스팅을 하기전에 클래스 체크
+    A a = (A)o;
+    a.a();
+  }
+}
+```
+
+```
+void m(Object o){
+  Class clazz = o.getClass();
+  if(clazz.getName().getSimpleName().equals("A")){
+    A a = (A)o;
+    a.a();
+  }
+}
+```
+### 로드타임 다이나믹 로드(런타임시 클래스 로딩 추가되는 마법)
+```
+java -cp bin A
+```
+```
+class A{
+  psvm(String[] args){
+    syso("hello");
+    Class.forName("java.util.Date"); // 런타임시에 클래스 로딩
+  }
+}
+```
