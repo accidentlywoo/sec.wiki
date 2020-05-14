@@ -40,7 +40,7 @@ class Person{
  - #: protected
  - -: private
  - 밑줄 : static
- - 스테레오 타입 : <<>> ex) <<interface>>
+ - 스테레오 타입 : <<>> ex) <\<interface\>>
 
 ## 관계 표시
 - 의존관계(사용관계) 표시 : 실선과 열린 화살촉 >
