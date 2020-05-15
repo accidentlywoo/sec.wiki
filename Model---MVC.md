@@ -1,7 +1,5 @@
 ## Console로 만드는 뒤지는 MVC Practice
 
-***
-
 ## UML 다이어그램
 ### View
 
