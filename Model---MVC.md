@@ -25,3 +25,4 @@ CustomerControl
 
 +addControl(Customer):void
 
++findAllControl():void
