@@ -2,11 +2,11 @@
 
 ## UML 다이어그램
 ### View(콘솔 뷰)
-CustomerMainView
+CustomerMainView [ has a Controller]
 
 -sc : Scanner
 
-+CustomerMainVie() //sc 초기화
++CustomerMainVie() //sc 초기화, has a 관계에 있는 컨트롤러 초기화
 
 +addView():void
 
