@@ -6,7 +6,7 @@ CustomerMainView [ has a Controller]
 
 -sc : Scanner
 
-+CustomerMainVie() //sc 초기화, has a 관계에 있는 컨트롤러 초기화
++CustomerMainView() //sc 초기화, has a 관계에 있는 컨트롤러 초기화
 
 +addView():void
 
