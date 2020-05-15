@@ -26,3 +26,14 @@ CustomerControl
 +addControl(Customer):void
 
 +findAllControl():void
+
++findByIdControll(String):void
+
++loginControl(String id, String pwd):void
+
+### Model
++add(Customer):void
+
++findAll():List<Customer>
+
++insert(Customer):void
