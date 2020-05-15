@@ -22,3 +22,6 @@ CustomerMainView [ has a Controller]
 
 ### Controller 
 CustomerControl
+
++addControl(Customer):void
+
