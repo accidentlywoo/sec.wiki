@@ -1,6 +1,4 @@
-# 특별
-
-***
+# 더 나아가기
 
 ## jar 파일 실행시키기
 
@@ -137,3 +135,55 @@ InputStream - OutputStream : 바이트단위의 입력 -> 바이트단위의 출
 
 -> 종류를 맞추지 않으면 문자깨짐 발생
 
+## java.io 주요클래스 체크
+### DataInputStream / DataOutputStream -> 타입별로 다양한 메소드들이 제공된다. 
+
+```
+writeInt(65);
+```
+
+문제점 : 다양한 타입별로 입력되는 데이터들은 출력시 그 타입과 순서를 알아야한다.
+
+-> 유지보수성이 떨어지고, 보안상 취약하다.
+
+### ObjectInputStream / ObjectOutputStream
+
+대표 메소드
+```
+writeObject(dt);
+```
+
+1. 객체의 필드(인스턴스 변수)
+2. 직렬화
+3. 송신
+
+--->
+1. 수신
+2. 역직렬화
+
+활용? : 분산시스템에서 사용한다!
+
+RMI(Romote Method Invocation)
+
+### BufferedInputStream / BufferedOutputStream
+```
+InputStream is = System.in; //-> 표준 입력시스템은 InputStream 타입
+
+InputStreamReader isr = new InputStreamReader(is); // 자바에만 있는 착한 녀석 Byte -> Char
+
+BufferedReader br = new BufferendReader(isr); //(한줄 입력은 BufferedReader 밖에 없당!)
+
+String line = br.readLine();
+```
+--간단하게 구현한 것이 바로 Scanner!
+
+```
+Scanner sc - new Scanner(System.in);
+sc.nextLine();
+```
+
+Java SE
+  정보용 클래스
+  - Object
+  - Class
+  - File
