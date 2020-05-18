@@ -115,7 +115,7 @@ java.io 입출력 라이브러리 사용 가능.
 
 <<abstract>>InputStream : 바이트단위 입력 : 이미지 파일, 멀티미디어, 텍스트 파일 가능
 
-<<abstract>>Reader : 문자단위
+<<abstract>>Reader : 문자단위 입력
 
 ### 출력
 
@@ -126,4 +126,14 @@ int r = fis.read();
 int r = fr.read();
 
 int r = is.read();
+
+<<abstract>>OutputStream : 바이트단위 출력 스트림 - FileOutputStream
+
+<<abstract>>Writer : 문자단위 출력 - FileWriter
+
+Reader - Writer : 문자단위의 입력 -> 문자단위의 출력
+
+InputStream - OutputStream : 바이트단위의 입력 -> 바이트단위의 출력
+
+-> 종류를 맞추지 않으면 문자깨짐 발생
 
