@@ -90,3 +90,40 @@ public class DynamicClassLoad {
 	}
 }
 ```
+
+## IO
+자바에서 데이터는 스트림(Stream)을 통해 입출력되므로 스트림의 특징을 잘 이해해야한다.
+
+Stream : 순차단방향 데이터 흐름 : ABC -C-B-A->
+
+java.io 입출력 라이브러리 사용 가능.
+
+### 입력
+
+키보드 : Stream - InputStream is = System.in;
+
+파일 : - FileInputStream fis = new FileInputStream("a.txt");
+
+파일 : Reader - FileReader fr = new FileReader("a.txt"); 
+
+소켓 : InputStream is = socket.getInputStream();
+
+프로세스 : InputStream is = process.getInputStream();
+
+
+***
+
+<<abstract>>InputStream : 바이트단위 입력 : 이미지 파일, 멀티미디어, 텍스트 파일 가능
+
+<<abstract>>Reader : 문자단위
+
+### 출력
+
+int r = is.read(); 
+
+int r = fis.read();
+
+int r = fr.read();
+
+int r = is.read();
+
