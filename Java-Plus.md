@@ -160,6 +160,19 @@ writeObject(dt);
 --->
 1. 수신
 2. 역직렬화
+```
+readObject(dt); // ClassNotFoundException dt = new Date();
+```
+1. Date 클래스 찾기
+2. JVM이 로드
+3. 바이트코드 검증
+4. 인터프리트
+-> ```Class clazz = Class.forName("Date");```
+
+클래스 타입의 객체생성
+-> ```clazz.newInstance();```
+
+
 
 활용? : 분산시스템에서 사용한다!
 
