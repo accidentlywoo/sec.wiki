@@ -151,6 +151,7 @@ writeInt(65);
 대표 메소드
 ```
 writeObject(dt);
+readObject();
 ```
 
 1. 객체의 필드(인스턴스 변수)
@@ -160,8 +161,10 @@ writeObject(dt);
 --->
 1. 수신
 2. 역직렬화
+
+### ObjectInputStream의 readObject 메소드의 동작
 ```
-readObject(dt); // ClassNotFoundException dt = new Date();
+readObject(); // ClassNotFoundException dt = new Date();
 ```
 1. Date 클래스 찾기
 2. JVM이 로드
@@ -174,6 +177,7 @@ readObject(dt); // ClassNotFoundException dt = new Date();
 
 -> ```clazz.newInstance();```
 
+객체인스턴스변수를 채움 : setter
 
 
 활용? : 분산시스템에서 사용한다!
