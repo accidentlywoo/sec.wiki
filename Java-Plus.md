@@ -167,9 +167,11 @@ readObject(dt); // ClassNotFoundException dt = new Date();
 2. JVM이 로드
 3. 바이트코드 검증
 4. 인터프리트
+
 -> ```Class clazz = Class.forName("Date");```
 
 클래스 타입의 객체생성
+
 -> ```clazz.newInstance();```
 
 
