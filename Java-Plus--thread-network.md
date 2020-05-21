@@ -20,4 +20,4 @@ Runnable영역에서는 Queue자료구조로 우선순위(JVM은 Thread를 Prior
 
 순서가 되서 Run상태로 들어올때, java.lang.Thread **run()**이 호출된다. : **CPU점유상태** : CPU점유는 OS와 CPU에따라 다르다. Runnable과 Run 메서드를 왔다갔다 할 수 있다.(ex>Time Slicing) 
 
-Run상태에서 모든 처리를 완료했을 때\(**run()종료**\), Dead 상태로 이동한다. **객체는 보전되고 Thread Scheduling에서 벗어난다. **
+Run상태에서 모든 처리를 완료했을 때\(**run()종료**\), Dead 상태로 이동한다. **객체는 보전되고 Thread Scheduling에서 벗어난다.**
