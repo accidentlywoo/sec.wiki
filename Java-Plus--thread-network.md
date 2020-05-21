@@ -10,6 +10,14 @@
 1. java.lang.Thread로 상속받기
 2. 스레드가 할일은 run()메서드에 재정의 한다.
 
+- <<interface>>Runnable
++run():void
+
+- java.lang.Thread
+-run():void
+
+-start():void
+
 스레드 시작은 반드시 start() 메서드를 호출해야 한다.
 
 ### JVM Thread Scheduling
