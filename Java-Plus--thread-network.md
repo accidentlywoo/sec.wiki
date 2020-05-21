@@ -25,7 +25,7 @@
 
 java.lang.Thread 의 **start()** 메소드 호출시 Stack 영역에 Thread Scheduler에의해 **Runnable상태**로 객체 이동한다.T**hread Scheduling됨**
 
-Runnable영역에서는 Queue자료구조로 우선순위(JVM은 Thread를 Priority방식과 Round-Robin방식을 사용)에 따라 쌓인다. 
+Runnable영역에서는 우선순위(JVM은 Thread를 Priority방식과 Round-Robin방식을 사용)로에 따라 쌓인다. 우선순위 내부에선 Queue자료구조로 쌓인다.
 
 순서가 되서 Run상태로 들어올때, java.lang.Thread **run()** 이 호출된다. : **CPU점유상태** : CPU점유는 OS와 CPU에따라 다르다. Runnable과 Run 메서드를 왔다갔다 할 수 있다.(ex>Time Slicing) 
 
