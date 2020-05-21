@@ -10,7 +10,7 @@
 1. java.lang.Thread로 상속받기
 2. 스레드가 할일은 run()메서드에 재정의 한다.
 
-- <<interface>>Runnable
+- \<<interface\>>Runnable
 +run():void
 
 - java.lang.Thread
