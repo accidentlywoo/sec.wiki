@@ -21,6 +21,8 @@
 
 스레드 시작은 반드시 start() 메서드를 호출해야 한다.
 
+Runnable 인터페이스를 구현한 구현체는, Thread클래스의 Runnable 구현체를 매개변수로 갖는 생성자를 사용해서 구현한다.
+
 ### JVM Thread Scheduling
 
 java.lang.Thread 의 **start()** 메소드 호출시 Stack 영역에 Thread Scheduler에의해 **Runnable상태**로 객체 이동한다.T**hread Scheduling됨**
