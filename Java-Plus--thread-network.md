@@ -38,3 +38,6 @@ Object에서 선언된 Method 들이다.
 wait()는 
 - wait(milliSeconds,..) : milliSeconds만큼 ***현재 쓰레드***를 일시중지
 - wait() : ***현재 쓰레드***를 일시 중지시키고, 공유자원을 사용하는 다른 Thread가 일시중지된 쓰레드를 notify()를 호출해줘야 Runnable상태로 갈 수 있다.
+
+wait()상태의 쓰레드가 여러개이면, notify()로 runnable상태로 변경되는 쓰레드의 순서는 Queue구조인것같다.(명시는 안했지만 FIFO이다)
+
