@@ -41,3 +41,5 @@ wait()는
 
 wait()상태의 쓰레드가 여러개이면, notify()로 runnable상태로 변경되는 쓰레드의 순서는 Queue구조인것같다.(명시는 안했지만 FIFO이다)
 
+wait(), notify() 는 synchronozed구문 내에서 사용된다. -> 공유 객체를 사용하는 Thread여야 한다.
+
