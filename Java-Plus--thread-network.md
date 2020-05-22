@@ -33,3 +33,8 @@ Runnable영역에서는 우선순위(JVM은 Thread를 Priority방식과 Round-Ro
 
 Run상태에서 모든 처리를 완료했을 때\(**run()종료**\), Dead 상태로 이동한다. **객체는 보전되고 Thread Scheduling에서 벗어난다.**
 
+### wait(), notify() 들
+Object에서 선언된 Method 들이다. 
+wait()는 
+- wait(milliSeconds,..) : milliSeconds만큼 ***현재 쓰레드***를 일시중지
+- wait() : ***현재 쓰레드***를 일시 중지시키고, 공유자원을 사용하는 다른 Thread가 일시중지된 쓰레드를 notify()를 호출해줘야 Runnable상태로 갈 수 있다.
