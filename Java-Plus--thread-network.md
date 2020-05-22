@@ -43,3 +43,12 @@ wait()상태의 쓰레드가 여러개이면, notify()로 runnable상태로 변�
 
 wait(), notify() 는 synchronozed구문 내에서 사용된다. -> 공유 객체를 사용하는 Thread여야 한다.
 
+### Vector / HashTable
+
+Vector - ArrayList 는 List인터페이스를 구현한 콜렉션 패키지의 친구들이다. 차이점은
+
+Vector는 쓰레드에 동기화처리가 되어있고, ArrayList는 쓰레드에 동기화 되어있지많다. 
+
+동기화 처리를 ArrayList를 사용해 복잡하게 처리를 하는 것 보다, Vector를 사용해 동기화를 구현하는 것이 안정성과 성능에 좋다.
+
+
