@@ -52,3 +52,4 @@ class Person{
 new -> other -> ObjectAid UML Diagram / class Diagram 사용!
 
 이클립스 Project Explorer에서 .java파일을 드레그 앤 드롭을 하면 UML을 자동으로 그려준다.
+(완벽하지 않게 때문에 항상 확인이 필요함)
