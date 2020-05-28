@@ -1,3 +1,5 @@
+
+***
 # UML
 
 ## 메소드 표기법
@@ -65,16 +67,17 @@ ObjectAid는 리벌스 엔지니어링만 지원한다.
 ### 액터 사이의 일반화 관계
 - 포함 관계 : ***반드시*** 포함하고 있다. : include
 
-UserCase1 --include--> UserCase2
+**UserCase1 --include--> UserCase2**
 
-UserCase1에 UserCase2가 반드시 포함한다.
+**UserCase1에 UserCase2가 반드시 포함한다.**
 
 흐름, 순서 X
 
 - 확장 관계 : ***선택적으로*** 포함하고 있다. : extends
 
-UserCase3 <--extends-- UserCase4
+**UserCase3 <--extends-- UserCase4**
 
-UserCase3은 UserCase4를 선택적으로 포함하고있다.
+**UserCase3은 UserCase4를 선택적으로 포함하고있다.**
 
 유스케이스 다이어그램 관계도를 그릴때, 왼쪽에 사용자[시작] 오른쪽에는 사용하는 외부 시스템을 그리자 
+
