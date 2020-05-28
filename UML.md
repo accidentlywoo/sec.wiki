@@ -53,3 +53,8 @@ new -> other -> ObjectAid UML Diagram / class Diagram 사용!
 
 이클립스 Project Explorer에서 .java파일을 드레그 앤 드롭을 하면 UML을 자동으로 그려준다.
 (완벽하지 않게 때문에 항상 확인이 필요함)
+
+### 리벌스 엔지니어링 / 포워드 엔지니어링
+리벌스 엔지니어링 : 이미 만들어진 클래스으와 구조를 도식화해준다. 
+
+ObjectAid는 리벌스 엔지니어링만 지원한다.
