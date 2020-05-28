@@ -71,7 +71,7 @@ UserCase1에 UserCase2가 반드시 포함한다.
 
 흐름, 순서 X
 
-- 확장 관계 : ***선택적으로 ***포함하고 있다. : extends
+- 확장 관계 : ***선택적으로*** 포함하고 있다. : extends
 
 UserCase3 <--extends-- UserCase4
 
