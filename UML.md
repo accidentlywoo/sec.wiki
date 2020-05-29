@@ -1,5 +1,4 @@
 
-***
 # UML
 
 ## 메소드 표기법
@@ -90,7 +89,9 @@ ObjectAid는 리벌스 엔지니어링만 지원한다.
 
 3. 설계 : Usecase 별 MVC(EBC : Entity Boundary Controll_Class)
 - ClassDiagram
-- SquenceDiagram : Combined Fragment : interactionOperator alt[if-elseif-...]/opt[if]
+- SquenceDiagram : 
+
+Combined Fragment : interactionOperator alt[if-elseif-...]/opt[if]
 
 4. 구현 : 세부클래스
 
