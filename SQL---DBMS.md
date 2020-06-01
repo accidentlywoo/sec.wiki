@@ -24,4 +24,5 @@ MySQL이나 다른 DBMS는 계정별로 여러개의 스키마를 가질 수 있
 -  바로 접속을 시도하면 lock 상태이다.
 
 2. system 계정으로 다시 접속해서 기본적으로 오라클(XE)에서 제공하는 교육용 계정 'hr/hr'을 사용하기 위한 명령어를 추가한다.
+
 `alter user hr identified by hr;`
