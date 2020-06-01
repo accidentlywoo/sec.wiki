@@ -101,6 +101,14 @@ DDL :
 
 **`<>` : 이 표현이 표준! 이표현을 사용하자**
 
+### 팁 : SQL 구문 처리 순서에서 보는 Column Alias 사용 가능한 구문 구분
+1. FROM 절 : Column Alias 사용 불가능
+2. WHERE 절 : Column Alias 사용 불가능
+3. GROUP BY 절 : Column Alias 사용 불가능
+4. HAVING 절 : Column Alias 사용 불가능
+5. SELECT 절 : **Column Alias 지정**
+6. ORDER BY 절 :** Column Alias 사용 가능**
+
 ***
 
 ### 용어 정리
