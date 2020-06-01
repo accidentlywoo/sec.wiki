@@ -66,3 +66,12 @@ MySQL이나 다른 DBMS는 계정별로 여러개의 스키마를 가질 수 있
 엔터티 별로 카디널러티의 수를 표현할 때 
 
 ![https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2FdmrQzj%2FbtqEwSpQwSB%2FCTKYsDmyHKQJV5syaw2ISk%2Fimg.png](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2FdmrQzj%2FbtqEwSpQwSB%2FCTKYsDmyHKQJV5syaw2ISk%2Fimg.png)
+-> N 표현
+![https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2FcrX9zP%2FbtqEw3LsZC3%2F1ISjdkNCQKDzbNjjTwE5s0%2Fimg.png](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2FcrX9zP%2FbtqEw3LsZC3%2F1ISjdkNCQKDzbNjjTwE5s0%2Fimg.png)
+-> 1 표현
+
+연관(참조) 관계를 표현할 때 
+
+- O : 선택참여
+
+- O표기 없으면 : 필수 참여
