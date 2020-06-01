@@ -109,6 +109,17 @@ DDL :
 5. SELECT 절 : **Column Alias 지정**
 6. ORDER BY 절 : **Column Alias 사용 가능**
 
+### NULL 의 특징
+NULL - 공집합, 아무것도 없다. 공백 표시
+
+NULL과 연산자가 만나면 무조건 NULL이 나온다.
+
+`where A = null`
+이런 식의 비교가 많은데, 의도한 결과와 다른 잘못된 결과가 나온다.
+
+`WHERE A IS NULL`
+NULL비교는 예약된 연산자를 사용해야 한다.
+
 ***
 
 ### 용어 정리
