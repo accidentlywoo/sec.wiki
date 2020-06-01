@@ -107,7 +107,7 @@ DDL :
 3. GROUP BY 절 : Column Alias 사용 불가능
 4. HAVING 절 : Column Alias 사용 불가능
 5. SELECT 절 : **Column Alias 지정**
-6. ORDER BY 절 :** Column Alias 사용 가능**
+6. ORDER BY 절 : **Column Alias 사용 가능**
 
 ***
 
