@@ -63,7 +63,7 @@ MySQL이나 다른 DBMS는 계정별로 여러개의 스키마를 가질 수 있
 
 주식별자 관계 : [JOB_HISTORY]ㅡ[EMPLOYEES] 실선. EMPLOYEES(부모)의 PK를 JOB_HISTORY(자식)의 PK로 참조하는 것
 
-엔터티 별로 카디널러티의 수를 표현할 때 
+### 엔터티 별로 카디널러티 참여 수를 표현할 때/ 참여 여부를 표현할 때 
 
 ![https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2FdmrQzj%2FbtqEwSpQwSB%2FCTKYsDmyHKQJV5syaw2ISk%2Fimg.png](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2FdmrQzj%2FbtqEwSpQwSB%2FCTKYsDmyHKQJV5syaw2ISk%2Fimg.png)
 -> 카디널리티 N 표현 : 선택 참여
