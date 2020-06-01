@@ -48,3 +48,15 @@ MySQL이나 다른 DBMS는 계정별로 여러개의 스키마를 가질 수 있
 **(중복된 요소를 갖으면 안된다. : 원자성을 갖는다.)**
 
 무료 클라이언트 'SqlDeveloper' 사용
+
+## ERD(Entity Relation Diagram) 이해하기
+객체지향의 부모 자식관계와 전혀 다르다.
+
+### 부모 엔터티를 찾는 방법
+엔터티(튜플)을 구분해주는 식별자 역할을 해주는 PK
+
+데이터가 먼저 입력되야하는 엔터티가 부모 엔터티라 할 수 있다.
+
+비식벽자 관계 : [JOBS]-----[EMPLOYEES] 점선으로 표시. JOBS(부모)의 PK가 EMPLOYEES(자식)의 일반 컬럼으로 참조될때 
+
+주식별자 관계 : [JOB_HISTORY]ㅡ[EMPLOYEES] 실선. EMPLOYEES(부모)의 PK를 JOB_HISTORY(자식) 엔터티가 참조하는 것
