@@ -126,5 +126,8 @@ NULL비교는 예약된 연산자를 사용해야 한다.
 ***
 
 ### 용어 정리
-- 개념 모델링 : 행, 튜플, 엔터티
-- 논리 모델링 : 
+- 개념 모델링 : 행, 튜플, 엔터티, 엔터티타입, 어트리뷰트
+- 논리 모델링 : 테이블, 행, 컬럼
+
+### 논리 데이터 모델을 물리 데이터 모델 변환
+![https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2FcgrFf6%2FbtqEFW0oSEi%2FJKeEj5UEA1xHbi3N2v3qWK%2Fimg.png](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2FcgrFf6%2FbtqEFW0oSEi%2FJKeEj5UEA1xHbi3N2v3qWK%2Fimg.png)
