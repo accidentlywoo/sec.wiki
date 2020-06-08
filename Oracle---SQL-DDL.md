@@ -123,6 +123,10 @@ dt1 TIMESTAMP
 
 날짜타입의 데이터는 자릿수 지정 절대하면 안된다.
 
+DATE타입으로할까? VARCHAR타입으로할까?
+
+- 자동으로 날짜발급 -> DATE / 입력을 받아야 되는 경우 -> 문자타입
+
 ```
 INSERT INTO 테이블명 VALUES(SYSDATE, SYSTIMESTAMP);
 
