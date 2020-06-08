@@ -1,4 +1,5 @@
 ## [DML] 계정 만들기
+Data Dictionary -> user_tables
 ```
 sqlplus
 ```
@@ -142,3 +143,46 @@ DT                        DT1
 ```
 
 아주 정확한 표현은 TIMESTAMP를 사용한다.
+
+## 테이블 만들기 + 제약조건
+Data Dictionary -> User Constraints
+
+### 제약 조건 정의
+구문
+```
+CREATE TABLE [schema] table
+    (column datatype [DEFAULT expr]
+    [column_constraint].
+    ...
+    [table_constraint][,...]);
+```
+
+열 레벨 제약 조건 구문
+```
+column [CONSTRAINT constraint_name] constraint_type,
+```
+
+테이블 레벨 제약 조건 구문
+```
+column,...
+   [CONSTRAINT constraint_name] constraint_type
+   (column, ...),
+```
+
+-> 테이블 레벨 제약조건 사용을 권장한다.
+
+제약 조건 유형
+1.NOT NULL
+2. UNIQUE
+3. PRIMARY KEY
+4. FORIEGN KEY
+5. CHECK
+
+
+
+예시를 보자
+```
+CREATE TABLE 사원(
+    사번 VARCHAR2(10) CONSTRAINT 
+);
+```
