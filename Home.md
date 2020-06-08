@@ -8,4 +8,4 @@
 ## [[javax.swing으로 GUI를 만들어보기]]
 ## [[Model - MVC]]
 ## [[SQL + DBMS]]
-## [[Oracle - SQL]]
+## [[Oracle - SQL DML]]
