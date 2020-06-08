@@ -178,11 +178,16 @@ column,...
 4. FORIEGN KEY
 5. CHECK
 
-
-
 예시를 보자
 ```
 CREATE TABLE 사원(
-    사번 VARCHAR2(10) CONSTRAINT 
+    사번 VARCHAR2(10) CONSTRAINT 사원_사번_pk PRIMARY KEY,
+    이름 VARCHAR2(20) NOT NULL,
+    직무 ID VARCHAR2(6),
+    주민번호 CHAR(13),
+    급여 NUMBER(7),
+    CONSTRAINT 사원_직무ID_fk FOREIGN KEY (직무ID) REFERENCES 직무(직무ID),
+    CONSTRAINT 사원_주민번호_uq UNIQUE (주민번호),
+    CONSTRAINT 사원_급여_ck CHECK (급여 >=0)
 );
 ```
