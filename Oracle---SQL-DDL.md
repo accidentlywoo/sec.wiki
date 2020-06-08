@@ -210,3 +210,4 @@ DELETE FROM 직무 WHERE 직무ID = 'A'; -- ERROR
 ~, CONSTRAINT 사원_직무ID_fk FOREIGN KEY (직무ID) REFERENCES 직무(직무ID) ON DELETE CASCADE
 ``` 
 자식 테이블을 생성할 때, 참조하는 부모 테이블의 정보가 삭제되면 같이 삭제되겠다는 제약조건! 업무에선 잘 사용하지 않는다.
+
