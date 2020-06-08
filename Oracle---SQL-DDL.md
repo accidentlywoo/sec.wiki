@@ -191,3 +191,18 @@ CREATE TABLE 사원(
     CONSTRAINT 사원_급여_ck CHECK (급여 >=0)
 );
 ```
+
+```
+INSERT INTO 직무(직무ID, 직무명) VALUES ('A', '인사업무');
+INSERT INTO 사원(사번, 이름, 직무ID, 급여) VALUES ('s1','n1','A', 1000);
+```
+```
+DELETE FROM 직무 WHERE 직무ID = 'A'; -- ERROR
+```
+부모 테이블에서 참조되고있는 자식테이블이 있을때 에러 발생
+
+사원 테이블 생성시
+```
+~, CONSTRAINT 사원_직무ID_fk FOREIGN KEY (직무ID) REFERENCES 직무(직무ID) ON DELETE CASCADE
+``` 
+자식 테이블을 생성할 때, 참조하는 부모 테이블의 정보가 삭제되면 같이 삭제되겠다는 제약조건! 업무에선 잘 사용하지 않는다.
