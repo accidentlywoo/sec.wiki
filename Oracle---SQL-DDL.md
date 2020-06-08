@@ -90,3 +90,55 @@ CREATE TABLE test(a number);
 ```
 Table created.
 ```
+### 테이블 생성
+```
+CREATE TABLE 테이블명(
+a CHAR,
+a1 CHAR(3),
+a2 VARCHAR2(3)
+)
+```
+CHAR타입은 문자열 길이를 지정하지 않아도 테이블 생성이 가능,
+(CHAR는 MAXIMUM 1자리로 생성됨 / NUMBER 문자길이를 지정하지 않으면 최댓값으로 생성)
+
+But VARCHAR는 문자길이를 꼭 지정해줘야 한다.(생성 에러)
+
+- CHAR은 고정 문자길이
+- VARCHAR (오라클은 VARCHAR2사용) 문자 길이만큼 저장
+
+오라클에서 제공하는 함수를 이용해서 컬럼의 문자열 길이를 알 수 있다.
+```
+SELECT LENGTH(a), LENGTH(a1), LENGTH(a2) FROM 테이블명;
+```
+
+```
+CREATE TABLE 테이블명(
+dt DATEm
+dt1 TIMESTAMP
+);
+```
+-DATE : DATE에도 년월일 시분초 정보가 들어있지만, 출력할때는 년월일만 보여준다.
+-TIMESTAMP : 밀리 세컨즈 단위의 자세한 시간정보를 보고싶을 땐, TIMESTAMP를 사용하자.
+
+날짜타입의 데이터는 자릿수 지정 절대하면 안된다.
+
+```
+INSERT INTO 테이블명 VALUES(SYSDATE, SYSTIMESTAMP);
+
+SELECT * FROM 테이블명;
+```
+성공 결과
+```
+DT                DT1
+------------------------------------------
+20/06/08          20/06/08 10:45:52.109000
+```
+
+```
+SELECT TO_CHAR(dt,'YY/MM/DD HH24:MI:SS'), dt1 FROM 테이블명;
+DT                        DT1
+------------------------------------------
+20/06/08 10:45:52         20/06/08 10:45:52.109000
+```
+
+아주 정확한 표현은 TIMESTAMP를 사용한다.
