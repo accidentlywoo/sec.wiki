@@ -19,7 +19,7 @@ BEGIN
   대입연산자 -> :=
   트랜잭션 완료 작업을 해야한다.
   dbms_output.put_line()-> 클라이언트 스크립트에 결과물을 찍어주는 함수.
-  SELECT 구문을 사용하려면, 컬럼 값을 변수에 담아서(INTO를 반드시사용, 사용안하면 에러) 사용해야한다.
+  SELECT 구문을 사용하려면 제약조건이 있다.
 END (프로시저명); 
 ```
 
@@ -27,3 +27,14 @@ END (프로시저명);
 - 기본 자료형 : 숫자형, 문자형, 날짜형 [%type]
 `COLUMN%type`
 - 참조 자료형 : 컬럼 참조형, 레코드 참조형
+
+프로시저에서 SELECT 구문
+```
+  SELECT pwd, name INTO vpwd, vname 
+  FROM customer 
+  WHERE id = 'id8';
+```
+반드시 INTO를 사용해서 지역변수로 담아서 출력해야하고, 
+일반적인 사용에서는 WHERE 절을 통해 단일 결과를 나오게 해야한다.(Scalar쿼리)
+
+여러 행을 출력하려면 Cursor을 만들어야 한다.
