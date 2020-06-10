@@ -9,3 +9,4 @@
 ## [[Model - MVC]]
 ## [[SQL + DBMS]]
 ## [[Oracle - SQL DDL]]
+## [[Oracle - etc Schema]]
