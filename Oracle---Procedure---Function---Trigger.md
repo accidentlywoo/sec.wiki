@@ -40,3 +40,16 @@ END (프로시저명);
 여러 행을 출력하려면 Cursor을 만들어야 한다.
 
 ### 프로시저에서 IF문
+
+## Trigger
+```
+CREATE OR REPLACE TRIGGER 트리거명
+    [AFTER/BEFORE] OF 컬럼 ... IN 테이블명
+    FOR EACH ROW
+BEGIN
+    INSERT/UPDATE/DELETE [DML만 가능]
+    (:old.컴럼명/:new.컬럼명)
+END;
+```
+
+트리거의 안쪽에 COMMIT/ROLLBACK을 사용하지 않는다.
