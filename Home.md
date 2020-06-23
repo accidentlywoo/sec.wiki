@@ -1,6 +1,7 @@
 # 자바 / 설계 / DBMS
 
 ## [[Java]]
+## [[Java2]]
 ## [[Java Plus]]
 ## [[Java Plus -thread/network]]
 ## [[UML]]
