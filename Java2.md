@@ -98,4 +98,59 @@ psvm(String[] args){
   syso(lee.equals(lee2);
 }
 ```
+### hashCode() 메서드
+hashCode() 메서드의 반환 값 : 인스턴스가 저장된 가상머신의 주소를 10진수로 반환 
 
+두 개의 서로 다른 메모리에 위치한 인스턴스가 동일하다는 것은?
+
+- 논리적으로 동일 : equals()의 반환값이 true
+
+- 동일한 hashCode 값을 가짐 : hashCode()의 반환값이 동일
+```
+Integer i1 = new Integer(100);
+Integer i2 = new Integer(100);
+
+syso(i1.equals(i2));
+syso(i1.hashCode());
+syso(i2.hashCode());
+// equals -> true // 값, hashcodee같다.
+
+syso(System.identityHashCode(i1));
+syso(System.identityHashCode(i2));//실제 메모리 값
+```
+### clone()메서드
+객체의 복사본을 만듦
+
+기본 틀(Prototype)으로 부터 같은 속성 값을 가진 객체의 복사본을 생성할 수 있음
+
+객체지향 프로그래밍의 정보은닉에 위배되는 가능성이 있으므로 복제할 객체는 cloneable 인터페이스를 명시해야 함
+```
+class Book implements Cloneable{//mark interface
+  String title;
+  String author;
+  public Book(String title, String author){
+    this.title = title;
+    this.author = author;
+  }
+  @Override
+  public String toString(){
+    return author + ","+title;
+  }
+  @Override
+  protected Object clone() throws CloneNotSupportedException{
+    return super.clone();
+  }
+}
+public class ToStringTest{
+  psvm(String[] args){
+    Book book = new Book("토지","박경리");
+    syso(book);
+    Book book2 = book.clone();
+    syso(book2);
+  }
+}
+```
+### finalize() 
+가비지 콜렉터가 호출, 리소스의 해제
+
+인스턴스가 힙메모리에 해지될때, 가비지컬렉터에 의해서 호출된다
