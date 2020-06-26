@@ -84,3 +84,48 @@ class Shape<T>{
 ```
 Shape의 T와 makeRectangle의 T는 전혀 다른 의미
 
+## 컬렉션 프레임 워크란
+프로그램 구현에 필요한 자료구조와 알고리즘을 구현해 놓은 라이브러리
+
+java.util 패키지에 구현되어 있음
+
+개발에 소요되는 시간을 절약하고 최적화된 라이브러리를 사용할 수 있음
+
+Collection 인터페이스와 Map 인터페이스로 구성됨
+
+- Array : 논리 - 연속, 물리 - 연속 : ArrayList, Vector
+- LinkedList : 논리 - 연속, 물리 - 연속X : LinkedList
+- Stack : LIFO, push(), pop()
+- Queue : FIFO, front(dequeue()), rear(enqueue())
+- Hash : 검색을 위한 자료구조, hash(key) - 산술연산을 사용해 빠르다. O(1) 
+collision, 데이터의 75%사용시, 데이터 용량 추가됨
+
+### Collection 인터페이스
+하나의 객체의 관리를 위해 선언된 인터페이스로 필요한 기본 메서드가 선언 되어 하위에 List, Set 인터페이스가 있음
+
+### Map 인터페이스
+쌍으로 이루어진 객체를 관리하는데 필요한 여러 메소드가 선언되어 있음
+
+Map을 사용하는 객체는 key-value 쌍으로 되어 있고 key는 중복될 수 없음
+
+## List 인터페이스
+Collection 하위 인터페이스
+
+객체를 순서에 따라 저장하고 관리하는데 필요한 메소드가 선언된 인터페이스
+
+배열의 기능을 구현하기 위한 메소드가 선언됨
+
+ArrayList, Vector, LinkedList
+
+### ArrayList와 Vector
+객체 배열 클래스
+
+Vector는 자바 2부터 제공된 클래스
+
+일반적으로 ArrayList를 더 많이 사용
+
+Vecto 는 멀티 쓰레드 프로그램에서 동기화를 지원
+
+동기화(synchronization) : 두 개의 쓰레드가 동시에 하나의 리소스에 접근 할 때 순서를 맞추어서 데이터의 오류가 방지하지 않도록 함
+
+capacity와 size는 다른 의미임
