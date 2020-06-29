@@ -193,3 +193,53 @@ TreeSet<Member> treeSet = new TreeSet<Member>(new Member());
 
 이미 Comparable 이 구현될 경우 Comparator를 이용하여 다른 정렬 방식을 정의할 수 있음
 
+## Map 인터페이스
+key-value pair의 객체를 관리하는데 필요한 메서드가 정의 됨
+
+key는 중복 될 수 없음
+
+검색을 위한 자료 구조
+
+key를 이용하여 값을 저장하거나 검색, 삭제 할 때 사용하면 편리함
+
+```
+index = hash(ket) //index는 저장 위치
+```
+key가 되는 객체는 객체의 유일성의 여부를 알기 위해 equals()와 hashCode()메서드를 재정의 함
+
+### HashMap 클래스
+Map 인터페이스를 구현한 클래스 중 가장 일반적으로 사용하는 클래스 HashTable 클래스는 자바2부터 제공된 클래스로 Vector처럼 동기화를 제공 함 pair자료를 쉽고 빠르게 관리할 수 있음
+
+### TreeMap 클래스
+key 객체를 정렬하여 key-value를 pair로 관리하는 클래스
+
+key에 사용되는 클래스에 Comparable, Comparator 인터페이스를 구현한 java에 많은 클래스들은 이미 Comparable이 구현되어 있음
+
+구현된 클래스를 key로 사용하는 경우는 구현할 필요 없음
+
+```
+public final class Integer extends Number implements Comparable<Integer>{
+...
+   public int compareTo(Integer anotherInteger){
+      return compare(this.value, anotherInteger.value);
+   }
+}
+```
+
+---
+
+# 정리
+
+## Collection 인터페이스
+하나의 객체의 관리를 위해 선언된 인터페이스로 필요한 기본 메서드가 선언되어 있음 하위에 List, Set 인터페이스가 있음
+
+- List 인터페이스 : 순서가 있는 자료 관리, 중복 허용. 이 인터페이스를 구현한 클래스는 ArrayList, Vector, LinkedList, Stack, Queue등이 있음
+
+- Set 인터페이스 : 순서가 정해져 있지 않음, 중복을 허용하지 않음. 이 인터페이스를 구현한 클래스는 HashSet, TreeSet 등이 있음 
+
+## Map 인터페이스
+쌍으로 이루어진 객체를 관리하는데 필요한 여러 메소드가 선언되어 있음
+
+Map을 사용하는 객체응 key-value 쌍으로 되어 있고 key는 중복될 수 없음
+
+Map : Hashtable ( - Properties), HashMap, TreeMap 
